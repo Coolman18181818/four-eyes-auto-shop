@@ -35,7 +35,7 @@ public class TestDataGenerator  implements Serializable{
 		Customer c2 = new Customer(FileManager.getUserNextID(), "Jimmy Yeap", "0187278989", "jim@gmail.com","123");
 		FileManager.writeUser(c2);
 		
-		Customer c3 = new Customer(FileManager.getUserNextID(), "Gay Lord", "0198235678", "gay@gmail.com","123");
+		Customer c3 = new Customer(FileManager.getUserNextID(), "Ray Lowe", "0198235678", "ray@gmail.com","123");
 		FileManager.writeUser(c3);
 		
 		Customer c4 = new Customer(FileManager.getUserNextID(), "Hell Oh Tey", "0123965769", "hello@gmail.com","123");
