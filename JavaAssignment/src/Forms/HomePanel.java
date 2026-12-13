@@ -289,7 +289,7 @@ public class HomePanel extends JPanel{
 			if (!FileManager.checkValidName(RegisterTbName.getText())) {return;}
 			else if (!FileManager.checkValidEmail(RegisterTbEmail.getText())){return;}
 			else if (!FileManager.checkRepeatingEmail(RegisterTbEmail.getText())) {return;}
-			else if (!FileManager.checkSamePassword(new String(RegisterTbPassword1.getPassword()), new String(RegisterTbPassword1.getPassword()))){return;}
+			else if (!FileManager.checkSamePassword(new String(RegisterTbPassword1.getPassword()), new String(RegisterTbPassword2.getPassword()))){return;}
 			else if (!FileManager.checkValidContact(RegisterTbContact.getText())) {return;}
 			else { //passes all checks, go back to login
 				Customer newcustomer = new Customer(FileManager.getUserNextID(),RegisterTbName.getText(),RegisterTbContact.getText(), RegisterTbEmail.getText(),new String(RegisterTbPassword1.getPassword()));
